@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <!-- TOP UTILITY BAR -->
+<div class="top-bar py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <!-- Left -->
+    <div class="top-left small">
+      <a href="#" class="me-3">Track Order</a>
+      <a href="#">Order History</a>
+    </div>
+
+    <!-- Right -->
+    <div class="top-right small">
+      <a href="#" class="me-3">Login</a>
+      <a href="#" class="btn btn-sm btn-warning">Sign Up</a>
+    </div>
+
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <!-- Brand / Heading -->
+    <a class="navbar-brand fw-bold" href="#">E-Commerce</a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Menu Links -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Product Intro</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="features.html">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="price.html">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+      </ul>
+
+      <!-- Search Bar -->
+      <form class="d-flex me-3">
+        <input class="form-control me-2" type="search" placeholder="Search Products">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+      <!-- Add to Cart -->
+      <a href="#" class="btn btn-warning">
+        <i class="bi bi-cart-plus"></i> Add to Cart
+      </a>
+
+    </div>
+  </div>
+</nav>
+<!-- 1️⃣ HERO SECTION -->
+<section class="hero-pricing">
+  <h1>Choose the Plan That Fits You Best</h1>
+  <p>Affordable plans for every need. Upgrade anytime with flexible billing.</p>
+  <img src="image/pricing.jpg" class="img-fluid mt-3" alt="Pricing Hero Image">
+</section>
+
+<!-- 2️⃣ PRICING TABLE / PLAN CARDS -->
+<section class="py-5" id="pricing">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Our Pricing Plans</h2>
+    <div class="row g-4 justify-content-center">
+
+      <!-- Basic Plan -->
+      <div class="col-md-4">
+        <div class="plan-card h-100 text-center">
+          <h4 class="fw-bold">Basic</h4>
+          <div class="plan-price">$10 <small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="bi bi-check-circle-fill"></i>1 User</li>
+            <li><i class="bi bi-check-circle-fill"></i>10 Products</li>
+            <li><i class="bi bi-check-circle-fill"></i>Email Support</li>
+          </ul>
+          <a href="#" class="btn btn-primary">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- Standard Plan (Popular) -->
+      <div class="col-md-4">
+        <div class="plan-card plan-popular h-100 text-center">
+          <h4 class="fw-bold">Standard</h4>
+          <div class="plan-price">$20 <small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="bi bi-check-circle-fill"></i>5 Users</li>
+            <li><i class="bi bi-check-circle-fill"></i>50 Products</li>
+            <li><i class="bi bi-check-circle-fill"></i>Priority Support</li>
+          </ul>
+          <a href="#" class="btn btn-warning">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="col-md-4">
+        <div class="plan-card h-100 text-center">
+          <h4 class="fw-bold">Premium</h4>
+          <div class="plan-price">$30 <small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="bi bi-check-circle-fill"></i>Unlimited Users</li>
+            <li><i class="bi bi-check-circle-fill"></i>Unlimited Products</li>
+            <li><i class="bi bi-check-circle-fill"></i>24/7 Support</li>
+          </ul>
+          <a href="#" class="btn btn-primary">Buy Now</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Billing Toggle -->
+    <div class="text-center mt-4">
+      <span>Billing: </span>
+      <button class="btn btn-outline-secondary btn-sm">Monthly</button>
+      <button class="btn btn-outline-secondary btn-sm">Yearly</button>
+    </div>
+  </div>
+</section>
+
+<!-- 3️⃣ FEATURE COMPARISON -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">Feature Comparison</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Basic</th>
+            <th>Standard</th>
+            <th>Premium</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Free Shipping</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>24/7 Support</td>
+            <td>✅</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>Advanced Analytics</td>
+            <td>❌</td>
+            <td>✅</td>
+            <td>✅</td>
+          </tr>
+          <tr>
+            <td>Unlimited Products</td>
+            <td>❌</td>
+            <td>❌</td>
+            <td>✅</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 4️⃣ DISCOUNT / OFFERS -->
+<section class="py-5">
+  <div class="container text-center">
+    <div class="discount-banner">
+      🎉 Yearly Subscription: Get 2 Months Free! Limited Time Offer
+    </div>
+    <p>Use Promo Code: <strong>SAVE2MONTHS</strong></p>
+  </div>
+</section>
+
+<!-- 5️⃣ TESTIMONIALS / SOCIAL PROOF -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">What Our Customers Say</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 testimonial">
+        <img src="image/rahul.jpg" alt="User">
+        <h6 class="fw-bold mt-2">Rohit Sharma</h6>
+        <div class="text-warning">★★★★★</div>
+        <p>Standard plan ne meri business growth boost kar di. Highly recommend!</p>
+      </div>
+      <div class="col-md-4 testimonial">
+        <img src="image/neha.jpg" alt="User">
+        <h6 class="fw-bold mt-2">Anjali Mehta</h6>
+        <div class="text-warning">★★★★☆</div>
+        <p>Excellent features for the price. Support team bhi fast aur helpful hai!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6️⃣ FAQ SECTION -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4 fw-bold">FAQs</h2>
+    <div class="accordion" id="faqPricing">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Can I upgrade my plan later?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            Yes, you can upgrade your plan anytime. Billing will adjust accordingly.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            Do you offer refunds?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Refunds are available within 14 days of purchase if you are not satisfied.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Are there discounts for yearly subscriptions?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Yes, yearly subscriptions offer 2 months free (or equivalent discount).
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7️⃣ CALL TO ACTION -->
+<section class="cta-section">
+  <h2 class="fw-bold mb-3">Ready to Get Started?</h2>
+  <p>Choose your plan and start using our services today!</p>
+  <a href="#pricing" class="btn btn-warning">Subscribe Now</a>
+</section>
+
+<!-- 8️⃣ FOOTER -->
+<footer class="footer bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">E-Commerce</h5>
+        <p>Fast delivery, secure payments, and easy returns. Your online shopping partner.</p>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Features</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Customer Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Contact Us</a></li>
+          <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Order Tracking</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Electronics</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Fashion</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Home & Kitchen</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Follow Us</h6>
+        <div class="d-flex gap-2 mt-2">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="text-center pb-3">&copy; 2026 E-Commerce. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

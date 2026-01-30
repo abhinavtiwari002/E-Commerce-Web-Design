@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Landing Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- TOP UTILITY BAR -->
+<div class="top-bar py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <!-- Left -->
+    <div class="top-left small">
+      <a href="#" class="me-3">Track Order</a>
+      <a href="#">Order History</a>
+    </div>
+
+    <!-- Right -->
+    <div class="top-right small">
+      <a href="#" class="me-3">Login</a>
+      <a href="#" class="btn btn-sm btn-warning">Sign Up</a>
+    </div>
+
+  </div>
+</div>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <!-- Brand / Heading -->
+    <a class="navbar-brand fw-bold" href="#">E-Commerce</a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Menu Links -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Product Intro</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="features.html">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="price.html">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+      </ul>
+
+      <!-- Search Bar -->
+      <form class="d-flex me-3">
+        <input class="form-control me-2" type="search" placeholder="Search Products">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+      <!-- Add to Cart -->
+      <a href="#" class="btn btn-warning">
+        <i class="bi bi-cart-plus"></i> Add to Cart
+      </a>
+
+    </div>
+  </div>
+</nav>
+
+<!-- 2️⃣ KEY FEATURES / HIGHLIGHTS -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Key Features</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card feature-card p-4 h-100 shadow-sm">
+          <i class="bi bi-bag-check"></i>
+          <h5 class="fw-bold mt-2">Fast & Secure Checkout</h5>
+          <p>Apka payment process secure aur fast hai</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card p-4 h-100 shadow-sm">
+          <i class="bi bi-credit-card"></i>
+          <h5 class="fw-bold mt-2">Multiple Payment Options</h5>
+          <p>Credit, Debit, UPI, NetBanking ya COD</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card p-4 h-100 shadow-sm">
+          <i class="bi bi-truck"></i>
+          <h5 class="fw-bold mt-2">Real-Time Order Tracking</h5>
+          <p>Aap apna order har step me track kar sakte hain</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card p-4 h-100 shadow-sm">
+          <i class="bi bi-arrow-counterclockwise"></i>
+          <h5 class="fw-bold mt-2">Easy Returns & Refunds</h5>
+          <p>Koi problem ho to return/refund ka easy process</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card feature-card p-4 h-100 shadow-sm">
+          <i class="bi bi-heart"></i>
+          <h5 class="fw-bold mt-2">Wishlist & Favorites</h5>
+          <p>Apne favourite products save karein</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3️⃣ BENEFITS / USER ADVANTAGE -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Why Choose Us?</h2>
+    <div class="row g-4">
+      <div class="col-md-4 d-flex align-items-start benefit-card">
+        <i class="bi bi-shield-lock"></i>
+        <div>
+          <h6 class="fw-bold">Secure Payments</h6>
+          <p>Aapka data hamesha safe rahega</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex align-items-start benefit-card">
+        <i class="bi bi-speedometer2"></i>
+        <div>
+          <h6 class="fw-bold">Fast Delivery</h6>
+          <p>24-48 ghante me product aapke ghar</p>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex align-items-start benefit-card">
+        <i class="bi bi-headset"></i>
+        <div>
+          <h6 class="fw-bold">24/7 Support</h6>
+          <p>Customer support hamesha aapke saath</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- 5️⃣ COMPARISON -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Our Features vs Competitors</h2>
+    <div class="table-responsive">
+      <table class="table table-bordered text-center comparison-table">
+        <thead class="table-dark">
+          <tr>
+            <th>Feature</th>
+            <th>Our Website</th>
+            <th>Other Website</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fast Delivery</td>
+            <td>✅</td>
+            <td>❌</td>
+          </tr>
+          <tr>
+            <td>Easy Returns</td>
+            <td>✅</td>
+            <td>❌</td>
+          </tr>
+          <tr>
+            <td>Secure Payments</td>
+            <td>✅</td>
+            <td>❌</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 6️⃣ TESTIMONIALS -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Customer Reviews</h2>
+    <div class="row g-4">
+      <div class="col-md-4 text-center testimonial">
+        <img src="image/rahul.jpg" alt="User">
+        <h6 class="fw-bold mt-2">Rahul Sharma</h6>
+        <div class="text-warning">★★★★★</div>
+        <p class="text-muted">Excellent service, fast delivery, and great quality products!</p>
+      </div>
+      <div class="col-md-4 text-center testimonial">
+        <img src="image/neha.jpg" alt="User">
+        <h6 class="fw-bold mt-2">Neha Verma</h6>
+        <div class="text-warning">★★★★☆</div>
+        <p class="text-muted">Really happy with the shopping experience.</p>
+      </div>
+      <div class="col-md-4 text-center testimonial">
+        <img src="image/Amit.jpg" alt="User">
+        <h6 class="fw-bold mt-2">Amit Patel</h6>
+        <div class="text-warning">★★★★★</div>
+        <p class="text-muted">Will definitely recommend to friends and family!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7️⃣ CALL TO ACTION -->
+<section class="cta-section">
+  <h2 class="fw-bold mb-3">Ready to Shop?</h2>
+  <p class="mb-4">Join thousands of happy customers today!</p>
+  <a href="#products" class="btn btn-warning">Shop Now</a>
+</section>
+
+<!-- 8️⃣ FOOTER -->
+<footer class="footer bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">E-Commerce</h5>
+        <p>Fast delivery, secure payments, and easy returns. Your online shopping partner.</p>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Features</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Customer Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Contact Us</a></li>
+          <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Order Tracking</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Electronics</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Fashion</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Home & Kitchen</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Follow Us</h6>
+        <div class="d-flex gap-2 mt-2">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="text-center pb-3">&copy; 2026 E-Commerce. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

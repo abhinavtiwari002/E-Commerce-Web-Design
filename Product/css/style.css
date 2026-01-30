@@ -1,0 +1,286 @@
+/* Navbar active link style */
+.navbar-nav .nav-link {
+  position: relative;
+  color: #fff; /* Default link color */
+  transition: color 0.3s;
+}
+
+/* On hover */
+.navbar-nav .nav-link:hover {
+  color: #ffc107; /* Yellow on hover */
+}
+
+.products-section .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.products-section .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.reviews-section h1 {
+    font-size: 60px;
+}
+
+.reviews-section .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reviews-section .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.top-bar {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.top-bar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-bar a:hover {
+    text-decoration: underline;
+}
+
+.top-bar .btn {
+    font-size: 12px;
+    padding: 4px 12px;
+}
+.chatbot {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 999;
+}
+
+.chatbot button {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+}
+
+.footer {
+    font-size: 14px;
+}
+
+.footer-link {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #ffc107;
+    text-decoration: underline;
+}
+
+.footer h5, .footer h6 {
+    color: #fff;
+}
+
+/* <---------Features-----------> */
+
+    .hero h1 { 
+        font-size: 48px; 
+        font-weight: 700; 
+    }
+    .hero p {
+         font-size: 20px;
+          margin-bottom: 30px; 
+        }
+    .feature-card i { 
+        font-size: 36px;
+         color: #0d6efd; 
+         margin-bottom: 15px;
+         }
+    .benefit-card i {
+         font-size: 30px;
+          color: #ffc107;
+           margin-right: 10px;
+         }
+    .comparison-table td, .comparison-table th { 
+        vertical-align: middle;
+     }
+    .testimonial img {
+         width: 60px; 
+         height: 60px;
+          border-radius: 50%;
+         }
+    .cta-section { 
+        background-color: #0d6efd;
+         color: #fff; 
+         text-align: center;
+          padding: 60px 20px;
+         }
+    .cta-section .btn {
+         padding: 12px 30px;
+          font-size: 18px; 
+        }
+
+        /* <------------------Pricing--------------> */
+
+        .hero-pricing { 
+            background-color: rgb(46, 9, 62); 
+            color: #fff; text-align: 
+            center; padding: 100px 20px; 
+        }
+    .hero-pricing h1 {
+         font-size: 42px; 
+         font-weight: 700;
+         }
+    .hero-pricing p { 
+        font-size: 18px;
+         margin-bottom: 30px;
+     }
+
+    /* Pricing Cards */
+    .plan-card { 
+        border: 1px solid #ddd;
+         border-radius: 10px; 
+         padding: 30px 20px;
+          transition: transform 0.3s;
+         }
+    .plan-card:hover { 
+        transform: translateY(-10px);
+         box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+        }
+    .plan-popular {
+         border: 2px solid #0d6efd; 
+         background-color: #f0f8ff;
+         }
+    .plan-price { 
+        font-size: 32px;
+         font-weight: 700;
+          margin: 15px 0;
+         }
+    .plan-features {
+         list-style: none;
+          padding-left: 0; 
+          margin-bottom: 20px;
+         }
+    .plan-features li { 
+        margin-bottom: 10px;
+     }
+    .plan-features li i { 
+        color: #0d6efd; 
+        margin-right: 8px;
+     }
+
+    /* Comparison Table */
+    .comparison-table td, .comparison-table th {
+         vertical-align: middle; 
+         text-align: center; 
+        }
+    .comparison-table th {
+         background-color: #f8f9fa;
+         }
+
+    /* Discount Banner */
+    .discount-banner { 
+        background-color: #ffc107;
+         color: #000;
+          text-align: center; 
+          padding: 10px; 
+          font-weight: 600;
+           border-radius: 5px;
+            margin-bottom: 20px;
+         }
+
+    /* Testimonials */
+    .testimonial img {
+         width: 60px; 
+         height: 60px; 
+         border-radius: 50%;
+         }
+    .testimonial {
+         text-align: center;
+          padding: 20px;
+           border: 1px solid #ddd; border-radius: 10px; 
+        }
+
+    /* CTA Section */
+    .cta-section { 
+        background-color: #0d6efd;
+         color: #fff;
+          text-align: center;
+           padding: 60px 20px; 
+        }
+    .cta-section .btn { 
+        padding: 12px 30px;
+         font-size: 18px; 
+        }
+
+
+    /* <-----------Reviews-----------------> */
+     .hero-reviews { 
+        text-align: center;
+         padding: 80px 20px;
+          background-color:rgb(46, 9, 62) ;
+           color: #fff;
+         }
+    .hero-reviews h1 { 
+        font-size: 42px; 
+        font-weight: 700;
+     }
+    .hero-reviews p {
+         font-size: 18px;
+          margin-top: 10px;
+         }
+
+    /* Review Cards */
+    .review-card {
+         background-color: #fff;
+          border-radius: 12px;
+           padding: 20px;
+            margin-bottom: 20px;
+             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+             }
+    .review-card img {
+         width: 60px;
+          height: 60px;
+           border-radius: 50%; 
+        }
+    .review-stars { 
+        color: #ffc107;
+     }
+    .verified-badge { 
+        background-color: #198754;
+         color: #fff;
+          font-size: 12px;
+           padding: 2px 6px; 
+           border-radius: 4px;
+            margin-left: 5px; 
+        }
+
+    /* Ratings Summary */
+    .rating-bar {
+         height: 8px;
+          background-color: #ddd; 
+          border-radius: 4px;
+           overflow: hidden; 
+           margin-bottom: 5px;
+         }
+    .rating-fill {
+         height: 100%;
+          background-color: #0d6efd;
+         }
+
+    /* CTA */
+    .cta-section {
+         text-align: center;
+          padding: 50px 20px;
+         }
+    .cta-section .btn { 
+        font-size: 18px; 
+        padding: 12px 25px;
+     }
+
+    /* Filters */
+    .review-filters .btn {
+         margin-right: 10px;
+          margin-bottom: 10px;
+         }

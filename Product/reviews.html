@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- TOP UTILITY BAR -->
+<div class="top-bar py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <!-- Left -->
+    <div class="top-left small">
+      <a href="#" class="me-3">Track Order</a>
+      <a href="#">Order History</a>
+    </div>
+
+    <!-- Right -->
+    <div class="top-right small">
+      <a href="#" class="me-3">Login</a>
+      <a href="#" class="btn btn-sm btn-warning">Sign Up</a>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+
+    <!-- Brand / Heading -->
+    <a class="navbar-brand fw-bold" href="#">E-Commerce</a>
+
+    <!-- Toggle Button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Menu Links -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Product Intro</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="features.html">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="price.html">Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="reviews.html">Reviews</a>
+        </li>
+      </ul>
+
+      <!-- Search Bar -->
+      <form class="d-flex me-3">
+        <input class="form-control me-2" type="search" placeholder="Search Products">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+      <!-- Add to Cart -->
+      <a href="#" class="btn btn-warning">
+        <i class="bi bi-cart-plus"></i> Add to Cart
+      </a>
+
+    </div>
+  </div>
+</nav>
+<!-- 1️⃣ HEADLINE / INTRO -->
+<section class="hero-reviews">
+  <h1>What Our Customers Say</h1>
+  <p>Real reviews from verified buyers who love our service</p>
+</section>
+
+<!-- 2️⃣ REVIEW FILTERS / SORTING -->
+<section class="py-4 container">
+  <div class="review-filters text-center">
+    <button class="btn btn-outline-primary btn-sm">Most Recent</button>
+    <button class="btn btn-outline-primary btn-sm">Highest Rated</button>
+    <button class="btn btn-outline-primary btn-sm">Lowest Rated</button>
+    <button class="btn btn-outline-primary btn-sm">All Products</button>
+  </div>
+</section>
+
+<!-- 3️⃣ RATINGS SUMMARY -->
+<section class="container py-4">
+  <h4>Overall Rating: 4.8 / 5</h4>
+  <div class="row align-items-center">
+    <div class="col-md-4">
+      <h2 class="fw-bold display-4">4.8</h2>
+      <div class="review-stars mb-2">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+      </div>
+      <p>Based on 350 reviews</p>
+    </div>
+    <div class="col-md-8">
+      <div class="mb-2">5 ⭐ <div class="rating-bar"><div class="rating-fill" style="width:80%"></div></div></div>
+      <div class="mb-2">4 ⭐ <div class="rating-bar"><div class="rating-fill" style="width:15%"></div></div></div>
+      <div class="mb-2">3 ⭐ <div class="rating-bar"><div class="rating-fill" style="width:4%"></div></div></div>
+      <div class="mb-2">2 ⭐ <div class="rating-bar"><div class="rating-fill" style="width:1%"></div></div></div>
+      <div class="mb-2">1 ⭐ <div class="rating-bar"><div class="rating-fill" style="width:0%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4️⃣ CUSTOMER REVIEWS / TESTIMONIALS -->
+<section class="py-5 container">
+  <div class="row g-4">
+
+    <!-- Review Card -->
+    <div class="col-md-4">
+      <div class="review-card">
+        <div class="d-flex align-items-center mb-2">
+          <img src="image/rahul.jpg" alt="User">
+          <div class="ms-3">
+            <h6 class="mb-0 fw-bold">Rahul Sharma <span class="verified-badge">Verified Buyer</span></h6>
+            <div class="review-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <small class="text-muted">Jan 10, 2026</small>
+          </div>
+        </div>
+        <p>"Great service and fast delivery! Highly recommend."</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="review-card">
+        <div class="d-flex align-items-center mb-2">
+          <img src="image/neha.jpg" alt="User">
+          <div class="ms-3">
+            <h6 class="mb-0 fw-bold">Anjali Mehta <span class="verified-badge">Verified Buyer</span></h6>
+            <div class="review-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-half"></i>
+            </div>
+            <small class="text-muted">Feb 2, 2026</small>
+          </div>
+        </div>
+        <p>"Product quality is excellent, customer support is responsive."</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="review-card">
+        <div class="d-flex align-items-center mb-2">
+          <img src="image/Amit.jpg" alt="User">
+          <div class="ms-3">
+            <h6 class="mb-0 fw-bold">Amit Shah<span class="verified-badge">Verified Buyer</span></h6>
+            <div class="review-stars">
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+              <i class="bi bi-star-fill"></i>
+            </div>
+            <small class="text-muted">Mar 5, 2026</small>
+          </div>
+        </div>
+        <p>"Loved the fast delivery and easy return policy."</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- 6️⃣ CALL TO ACTION -->
+<section class="cta-section">
+  <h2 class="fw-bold mb-3">Share Your Experience!</h2>
+  <p>Help others by writing a review for our products and services.</p>
+  <a href="#" class="btn btn-warning">Write a Review</a>
+</section>
+
+<!-- 8️⃣ FOOTER -->
+<footer class="footer bg-dark text-light pt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold">E-Commerce</h5>
+        <p>Fast delivery, secure payments, and easy returns. Your online shopping partner.</p>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Features</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Customer Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Contact Us</a></li>
+          <li><a href="#" class="text-light text-decoration-none">FAQ</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Order Tracking</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Electronics</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Fashion</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Home & Kitchen</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Follow Us</h6>
+        <div class="d-flex gap-2 mt-2">
+          <a href="#" class="text-light fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="text-center pb-3">&copy; 2026 E-Commerce. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
